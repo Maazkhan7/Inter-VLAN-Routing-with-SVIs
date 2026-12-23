@@ -55,6 +55,8 @@ In the previous labs, an **external router** routed between VLANs. A **multilaye
 
 ## 🗺 Topology
 
+![Network topology](images/topology.png)
+
 ```
                   ┌─────────────────────────────────────────┐
                   │   Multilayer Switch0 (SW-1)  3560-24PS  │
@@ -394,6 +396,26 @@ Minimum = 0ms, Maximum = 0ms, Average = 0ms
 - [ ] Routed ports on a multilayer switch (`no switchport`)
 - [ ] EtherChannel
 - [ ] DTP modes, VTP and spanning tree basics
+
+---
+
+## 📸 Screenshots
+
+**SW1 IP interface brief**
+
+![SW1 IP interface brief](images/01-sw1-ip-interface-brief.png)
+
+**SW1 ping**
+
+![SW1 ping](images/02-sw1-ping.png)
+
+**SW1 IP route**
+
+![SW1 IP route](images/03-sw1-ip-route.png)
+
+**SW1 ping**
+
+![SW1 ping](images/04-sw1-ping.png)
 
 ---
 
